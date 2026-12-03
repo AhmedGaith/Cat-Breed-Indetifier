@@ -1,0 +1,26 @@
+{
+  "n_samples": 1999,
+  "n_classes_present": 6,
+  "accuracy": 0.7363681840920461,
+  "macro_precision": 0.7276539719902516,
+  "macro_recall": 0.7748550712110781,
+  "macro_f1": 0.7440680142642652,
+  "weighted_precision": 0.7559442320183444,
+  "weighted_recall": 0.7363681840920461,
+  "weighted_f1": 0.7383858680813197,
+  "classes_present": [
+    "american_shorthair",
+    "bengal",
+    "maine_coon",
+    "ragdoll",
+    "scottish_fold",
+    "sphinx"
+  ],
+  "train_seconds": 10.08,
+  "predict_seconds": 7.16,
+  "classifier": "svm_rbf",
+  "params": {
+    "C": 1.0
+  },
+  "train_pool_size": 2881
+}

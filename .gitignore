@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Datasets (large, downloaded/merged separately)
+dataset/raw/
+dataset/raw_merged/
+dataset/raw_*/
+dataset/manifests/*.csv
+dataset/manifests/*.json
+
+# Extracted features (rebuilt with `python -m src.features`)
+features/*.npy
+features/*.csv
+features/*.json
+
+# Keep the trained model so the Streamlit app works from a fresh clone
+# (23 MB, under GitHub's per-file limit)
+models/*.pkl
+models/*.h5
+models/*.keras
+
+# Generated outputs: keep the figures/results used by the report
+outputs/figures/*.pdf
+outputs/results/*.md
+
+# Preserved 67-class run (10+ GB, local only)
+archive/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

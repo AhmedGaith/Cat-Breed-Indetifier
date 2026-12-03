@@ -1,0 +1,101 @@
+{
+  "created_utc": "2026-12-03T08:31:15.385119+00:00",
+  "seed": 42,
+  "cap_per_class": 500,
+  "common_pool_size": 2753,
+  "n_classes": 6,
+  "validation_results": {
+    "svm_rbf": {
+      "classifier": "svm_rbf",
+      "params": "{\"C\": 1.0}",
+      "train_seconds": 9.21,
+      "predict_seconds": 7.28,
+      "n_samples": 2000,
+      "n_classes_present": 6,
+      "accuracy": 0.746,
+      "macro_precision": 0.7254245891881869,
+      "macro_recall": 0.7876823773558654,
+      "macro_f1": 0.7493077274320646,
+      "weighted_precision": 0.7628206620090304,
+      "weighted_recall": 0.746,
+      "weighted_f1": 0.746862413763353
+    },
+    "random_forest": {
+      "classifier": "random_forest",
+      "params": "{\"n_estimators\": 300, \"max_depth\": null}",
+      "train_seconds": 9.11,
+      "predict_seconds": 0.14,
+      "n_samples": 2000,
+      "n_classes_present": 6,
+      "accuracy": 0.7035,
+      "macro_precision": 0.6856603135850087,
+      "macro_recall": 0.7544411975645988,
+      "macro_f1": 0.7099700677170838,
+      "weighted_precision": 0.7227571390103016,
+      "weighted_recall": 0.7035,
+      "weighted_f1": 0.699295574698507
+    },
+    "knn": {
+      "classifier": "knn",
+      "params": "{\"n_neighbors\": 15}",
+      "train_seconds": 0.0,
+      "predict_seconds": 0.24,
+      "n_samples": 2000,
+      "n_classes_present": 6,
+      "accuracy": 0.708,
+      "macro_precision": 0.6937588749852547,
+      "macro_recall": 0.7510758253021904,
+      "macro_f1": 0.7092267516046397,
+      "weighted_precision": 0.737414778336034,
+      "weighted_recall": 0.708,
+      "weighted_f1": 0.7027692117355342
+    },
+    "logistic_regression": {
+      "classifier": "logistic_regression",
+      "params": "{\"C\": 1.0}",
+      "train_seconds": 1.54,
+      "predict_seconds": 0.01,
+      "n_samples": 2000,
+      "n_classes_present": 6,
+      "accuracy": 0.6725,
+      "macro_precision": 0.6413656226189267,
+      "macro_recall": 0.7245782525746182,
+      "macro_f1": 0.6653566114643282,
+      "weighted_precision": 0.7068432406591131,
+      "weighted_recall": 0.6725,
+      "weighted_f1": 0.6765205162335806
+    }
+  },
+  "selected_classifier": "svm_rbf",
+  "selected_params": {
+    "C": 1.0
+  },
+  "final_train_pool_size": 2881,
+  "test_metrics": {
+    "n_samples": 1999,
+    "n_classes_present": 6,
+    "accuracy": 0.7363681840920461,
+    "macro_precision": 0.7276539719902516,
+    "macro_recall": 0.7748550712110781,
+    "macro_f1": 0.7440680142642652,
+    "weighted_precision": 0.7559442320183444,
+    "weighted_recall": 0.7363681840920461,
+    "weighted_f1": 0.7383858680813197,
+    "classes_present": [
+      "american_shorthair",
+      "bengal",
+      "maine_coon",
+      "ragdoll",
+      "scottish_fold",
+      "sphinx"
+    ],
+    "train_seconds": 10.08,
+    "predict_seconds": 7.16,
+    "classifier": "svm_rbf",
+    "params": {
+      "C": 1.0
+    },
+    "train_pool_size": 2881
+  },
+  "test_classification_report_accuracy": 0.7363681840920461
+}

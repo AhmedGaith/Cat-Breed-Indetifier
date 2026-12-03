@@ -1,0 +1,30 @@
+{
+  "note": "Validation-only ablation for the merged six-class dataset. Logistic regression on identical features.",
+  "rows": [
+    {
+      "regime": "Natural prior, all training images",
+      "accuracy": 0.7285,
+      "macro_f1": 0.7186
+    },
+    {
+      "regime": "Class-capped pool, unweighted",
+      "accuracy": 0.676,
+      "macro_f1": 0.6753
+    },
+    {
+      "regime": "Class-capped pool, class_weight='balanced'",
+      "accuracy": 0.6755,
+      "macro_f1": 0.6737
+    },
+    {
+      "regime": "Class-capped + target-prior weights",
+      "accuracy": 0.6885,
+      "macro_f1": 0.6869
+    },
+    {
+      "regime": "Class-capped + prior correction at prediction",
+      "accuracy": 0.698,
+      "macro_f1": 0.6992
+    }
+  ]
+}

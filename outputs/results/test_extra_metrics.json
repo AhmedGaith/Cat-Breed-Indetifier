@@ -1,0 +1,12 @@
+{
+  "majority_label": "american_shorthair",
+  "majority_accuracy": 0.38469234617308656,
+  "majority_macro_f1": 0.09260597302504818,
+  "chance_accuracy": 0.16666666666666666,
+  "top1_accuracy": 0.7363681840920461,
+  "top2_accuracy": 0.9059529764882441,
+  "top3_accuracy": 0.968984492246123,
+  "top5_accuracy": 0.9984992496248124,
+  "n_samples": 1999,
+  "n_classes": 6
+}

@@ -1,0 +1,34 @@
+{
+  "total_images": 13328,
+  "total_pet_groups": 13328,
+  "classes": 6,
+  "splits": {
+    "train": 9329,
+    "val": 2000,
+    "test": 1999
+  },
+  "class_size": {
+    "min": 448,
+    "median": 2138.0,
+    "mean": 2221.3333333333335,
+    "max": 5125,
+    "imbalance_ratio": 11.439732142857142
+  },
+  "image_width": {
+    "min": 65,
+    "median": 300.0,
+    "max": 6048
+  },
+  "image_height": {
+    "min": 65,
+    "median": 291.0,
+    "max": 8688
+  },
+  "shortest_side": {
+    "min": 65,
+    "median": 280.0,
+    "max": 5792,
+    "below_224": 2413
+  },
+  "aspect_ratio_median": 1.0450970632155303
+}
