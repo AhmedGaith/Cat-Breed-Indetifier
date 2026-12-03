@@ -147,6 +147,25 @@ analysis.
 Full write-up: [`docs/report.md`](docs/report.md). Presentation outline:
 [`docs/presentation_outline.md`](docs/presentation_outline.md).
 
+## Comparing the 67-class and 6-class runs
+
+The first attempt used all 67 Kaggle labels and reached only **21.2% accuracy /
+14.8% macro F1**, with 21 of 66 classes at F1 = 0. The merged six-class run
+reaches **73.6% accuracy / 74.4% macro F1**. The figures and a ready-to-speak
+script are in
+[`docs/comparison_talking_points.md`](docs/comparison_talking_points.md):
+
+| Figure | What it shows |
+|---|---|
+| [`67class_problem_diagnosis.png`](outputs/figures/67class_problem_diagnosis.png) | Per-class F1 collapse, misleading accuracy, 51,010:1 imbalance |
+| [`before_after_metrics.png`](outputs/figures/before_after_metrics.png) | Headline metric gains (+52 to +60 points) |
+| [`shared_breeds_f1.png`](outputs/figures/shared_breeds_f1.png) | Same six breeds: 7–58% → 61–89% F1 |
+| [`comparison_dashboard.png`](outputs/figures/comparison_dashboard.png) | One-slide 2×2 summary |
+
+The comparison deliberately notes that fewer classes make the task easier
+(chance accuracy rises from 1.5% to 16.7%); the apples-to-apples evidence is
+the per-class F1 of the shared breeds, not headline accuracy alone.
+
 ## Structure
 
 ```text
@@ -225,10 +244,14 @@ python -m src.evaluate_extra
 # 7. Generate docs/report.md and the presentation outline
 python -m src.report
 
-# 8. Predict a single image
+# 8. Before/after figures vs the preserved 67-class run
+#    (requires the local archive/67class results)
+python -m src.compare_experiments
+
+# 9. Predict a single image
 python -m src.predict path/to/cat.jpg --top-k 3
 
-# 9. Optional Streamlit demo
+# 10. Optional Streamlit demo
 streamlit run app.py
 ```
 
@@ -242,6 +265,7 @@ Artifacts:
 - `outputs/results/validation_results.csv`
 - `outputs/results/test_metrics.json`
 - `outputs/results/test_predictions.csv`
+- `outputs/results/comparison_67_vs_6.json`
 - `outputs/figures/*.png`
 
 ## Stages

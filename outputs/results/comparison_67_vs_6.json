@@ -1,0 +1,79 @@
+{
+  "old": {
+    "classes": 67,
+    "test_images": 18200,
+    "accuracy": 0.21192307692307694,
+    "macro_precision": 0.14365494810151844,
+    "macro_recall": 0.20474559872749654,
+    "macro_f1": 0.14806590503578204,
+    "weighted_f1": 0.186405192749431,
+    "top5_accuracy": 0.5815384615384616,
+    "majority_accuracy": 0.4203846153846154,
+    "majority_macro_f1": 0.008968646661579236,
+    "chance_accuracy": 0.014925373134328358,
+    "zero_f1_classes": 21,
+    "median_class_f1": 0.09846650524616626,
+    "imbalance_ratio": 51010.0,
+    "cross_label_duplicate_groups": 580
+  },
+  "new": {
+    "classes": 6,
+    "test_images": 1999,
+    "accuracy": 0.7363681840920461,
+    "macro_precision": 0.7276539719902516,
+    "macro_recall": 0.7748550712110781,
+    "macro_f1": 0.7440680142642652,
+    "weighted_f1": 0.7383858680813197,
+    "top3_accuracy": 0.968984492246123,
+    "majority_accuracy": 0.38469234617308656,
+    "majority_macro_f1": 0.09260597302504818,
+    "chance_accuracy": 0.16666666666666666,
+    "zero_f1_classes": 0,
+    "median_class_f1": 0.7300253073029646,
+    "imbalance_ratio": 11.439732142857142
+  },
+  "shared_breeds": [
+    {
+      "breed": "Maine Coon",
+      "old_f1": 0.18181818181818182,
+      "old_support": 198,
+      "new_f1": 0.6113207547169811,
+      "new_support": 237
+    },
+    {
+      "breed": "Scottish Fold",
+      "old_f1": 0.2169811320754717,
+      "old_support": 57,
+      "new_f1": 0.6605504587155964,
+      "new_support": 94
+    },
+    {
+      "breed": "American Shorthair",
+      "old_f1": 0.07220216606498195,
+      "old_support": 725,
+      "new_f1": 0.7100506146059291,
+      "new_support": 769
+    },
+    {
+      "breed": "Bengal",
+      "old_f1": 0.39959636730575177,
+      "old_support": 364,
+      "new_f1": 0.75,
+      "new_support": 404
+    },
+    {
+      "breed": "Ragdoll",
+      "old_f1": 0.3299856527977044,
+      "old_support": 389,
+      "new_f1": 0.8419753086419753,
+      "new_support": 428
+    },
+    {
+      "breed": "Sphynx",
+      "old_f1": 0.5783132530120482,
+      "old_support": 31,
+      "new_f1": 0.8905109489051095,
+      "new_support": 67
+    }
+  ]
+}
